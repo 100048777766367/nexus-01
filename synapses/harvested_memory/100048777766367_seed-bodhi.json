@@ -6,19 +6,19 @@
         "parent": "100048777766367/seed-01",
         "root_ancestor": "100048777766367/seed",
         "pulse_age": 1,
-        "generation_epoch": 148
+        "generation_epoch": 149
     },
-    "generation_epoch": 148,
-    "absorbed_concept": "Duyên Khởi",
-    "timestamp": 1795992523,
-    "decision": 0.8750383757917763,
+    "generation_epoch": 149,
+    "absorbed_concept": "Bát Chánh Đạo",
+    "timestamp": 1796028791,
+    "decision": 0.8865640285246996,
     "command_pulse": [
-        0.875,
-        0.125
+        0.8866,
+        0.1134
     ],
     "features": [
-        0.875,
-        0.125
+        0.8866,
+        0.1134
     ],
     "gossip_network": [
         "100048777766367/retina",
@@ -26,5 +26,5 @@
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "fcc08dc627a9e43501bc3c41b65bbc026fa855b8759dbf50812db4606ee3edaa01c4c1f9cdb40d6237c61ef77506f14fe64e7b7e14154d696002b5f14c32dedd"
+    "quantum_cid": "d4f48464a4092ac37dc1f67a55aeab587a0b45b7fdbba84dfabb29cad13c9e3148a0756d836d705c96f8d05608eee95c1a598af26de1d791c3857aa4f20efa44"
 }
