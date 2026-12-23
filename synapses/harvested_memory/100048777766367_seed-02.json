@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 195
+        "generation_epoch": 197
     },
-    "generation_epoch": 195,
-    "consensus_decision": 0.8991,
+    "generation_epoch": 197,
+    "consensus_decision": 0.8982,
     "command_pulse": [
-        0.8991,
-        0.1009
+        0.8982,
+        0.1018
     ],
     "features": [
-        0.8991,
-        0.1009
+        0.8982,
+        0.1018
     ],
     "gradients_for_ancestors": [
-        -0.0008,
-        -0.0002
+        -0.001,
+        -0.0003
     ],
-    "absorbed_sample": "Stories and Alibis: Stories and Alibis is the debut studio album by Matchbook Romance. The album was",
+    "absorbed_sample": "Lewis Pollard: Sir Lewis Pollard whose will was dated 1526 when he retired to Grilstone in the paris",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "fb981f18946876dcc3148383c5cc159b7b44ad8b7957d52c158bd1abf4a4020fe0da1eed04259a6cf939f7e5fbe83eef8426179978fdd754e0e0f08e988b9a42"
+    "quantum_cid": "b2a7188d8e8e9e006dd61be9c488c6b1acd831b2855f538db523c888db8bd289c9fcc94f865f2cfae41e72ed420d9d1e7cdc3092ec1d247f3eb35d0ab772c703"
 }
