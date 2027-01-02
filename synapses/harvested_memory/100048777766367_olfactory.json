@@ -2,31 +2,33 @@
     "contract": "bodhi.olfactory.v2",
     "identity": "100048777766367/olfactory",
     "source": "olfactory_nose",
-    "epoch": 13,
-    "timestamp": 1798871782,
-    "cid": "5270e901ea8c66a3050245ec91567c3165970c6d3874b62c7a948ef2a20f917f01320cb065b7d714db676c4b81f8d61d5c6a8be0df1c0fb0fc369003ee33fbef",
+    "epoch": 14,
+    "timestamp": 1798914585,
+    "cid": "ea84d6b3e7b20da097694a400ad11b5c0ce4505149dc12d58d58e1275e4e835c81144fe7f3604f46ba7dd324b0931da767874a4f073d52935b64a84798d8dda3",
     "features": [
-        0.3669,
-        0.3738
+        0.1559,
+        0.76
     ],
     "chemical_signature": [
-        0.7813,
-        0.202,
-        0.0,
-        0.399
+        0.821,
+        0.295,
+        0.35,
+        0.3685
     ],
     "molecular_assay": {
-        "pubchem_cid": 16666,
-        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/16666",
-        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/16666/PNG",
-        "title": "(-)-Menthol",
-        "formula": "C10H20O",
-        "smiles": "CC1CCC(C(C1)O)C(C)C",
-        "molecular_weight": 156.26,
-        "xlogp": 3.0,
-        "tpsa": 20.2,
-        "structural_alerts": [],
-        "classification": "🌿 SWEET_FLORAL_AROMA",
+        "pubchem_cid": 3314,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/3314",
+        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3314/PNG",
+        "title": "Eugenol",
+        "formula": "C10H12O2",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "molecular_weight": 164.2,
+        "xlogp": 2.0,
+        "tpsa": 29.5,
+        "structural_alerts": [
+            "ALLYL_PHENOL_SPICE_MOTIF"
+        ],
+        "classification": "🌶️ PUNGENT_SPICE_SULFUR",
         "data_source": "pubchem_pug_rest_live"
     }
 }
