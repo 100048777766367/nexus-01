@@ -3,19 +3,19 @@
     "node_dna": {
         "identity": "100048777766367/nexus-01",
         "generation": "F1_MODULAR_NEXUS",
-        "generation_epoch": 230,
+        "generation_epoch": 231,
         "architecture": "Decomposed_Microkernel_v1"
     },
-    "generation_epoch": 230,
-    "timestamp": 1798841492,
-    "decision": 0.5297,
+    "generation_epoch": 231,
+    "timestamp": 1798869332,
+    "decision": 0.534,
     "command_pulse": [
-        0.5297,
-        0.4703
+        0.534,
+        0.466
     ],
     "features": [
-        0.5297,
-        0.4703
+        0.534,
+        0.466
     ],
     "gossip_network": [
         "100048777766367/seed",
@@ -33,5 +33,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "dc78e1edf18df2cd7f6658f5493f12d6c849c680d1cdb0b7e795b5834d793f5a44510004a8a2aa362035014c5dc4657eb8066b9747639134114b0e5cdeb7b301"
+    "quantum_cid": "5f5bf0e58d93707d3d80270e91d621ddb644f04bc3e89189a10c64f929dc1ee30336bbdf8c585a22b84fc8237987bdc4901ddafcad2c081f438e876930a8cb12"
 }
